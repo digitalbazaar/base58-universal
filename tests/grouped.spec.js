@@ -17,6 +17,10 @@ describe('Base58 group boundaries', () => {
       [[255, 255, 255], '2UzHL'],
       [[1, 0, 0, 0], '2UzHM'],
       [[1, 0, 0, 1], '2UzHN'],
+      // Four significant bytes, leading zeros and the next group.
+      [[255, 255, 255, 255], '7YXq9G'],
+      [[0, 0, 255, 255, 255, 255], '117YXq9G'],
+      [[255, 255, 255, 255, 255], 'VtB5VXc'],
       [[116, 121, 2, 126, 161, 0], '211111111'],
       [[255, 255, 255, 255, 255, 255], '3CUsUpv9t']
     ];
